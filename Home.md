@@ -1,1 +1,1 @@
-Welcome to the sua-chua-may-tinh-tai-nha wiki!
+Rat han hanh phuc vu quy khach den voi dich vu [sua chua may tinh tai nha](http://www.technology289.com/2016/01/sua-chua-may-tinh-tai-nha-ha-noi.html) va [do muc may in tai ha noi](http://www.technology289.com/2016/01/do-muc-may-in-tai-nha.html) cua chung toi
